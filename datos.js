@@ -63,6 +63,17 @@ const DATOS = {
     { p: "¿Emiten certificado de los cursos? ¿Sirve para el CV?",
       r: "Sí, entregamos certificado y lo podés sumar a tu CV. Si lo necesitás para un trabajo o un trámite puntual, consultanos antes de anotarte.",
       wa: "Hola Beto, quiero consultar por los certificados de los cursos.", boton: "Consultar por certificados" }
+    { p: "Asesoramiento en trámites ante el RENAR",
+      r: "¿Necesitás realizar un trámite ante el RENAR y no sabés por dónde empezar? Desde la Academia de Tiro Beto Vita te acompañamos en toda la gestión, desde el inicio hasta su presentación oficial.
+Trámites que gestionamos:
+* Reempadronamiento y regularización de armas de fuego no registradas.
+* Tenencia de armas recibidas por herencia.
+* Solicitud y renovación de portación de arma de fuego.
+* Inscripción y recategorización de Sectores de Guarda (SDG).
+* Certificación de idoneidad de tiro.
+* Inscripción y trámites para instructores de tiro.
+Contactanos para recibir asesoramiento personalizado",
+      wa: "Hola Beto, quiero consultar por los trámites del RENAR.", boton: "Consultar" }
   ],
 
   // Galería: una línea por foto o video, en el orden en que se ven.
