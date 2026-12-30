@@ -16,7 +16,7 @@ const DATOS = {
     { nombre: "Alberto Daniel Vita", rol: "Director e instructor de tiro", texto: "Mecánico armero. Está al frente de la academia y de la formación de nuevos instructores.", foto: "fotos/beto.webp" },
     { nombre: "Ariel Appezzato", rol: "Instructor de tiro", texto: "", foto: "" },
     { nombre: "Pablo Chazarreta", rol: "Instructor de tiro", texto: "", foto: "" },
-    { nombre: "Ibai Remorini", rol: "Instructor de tiro", texto: "ITB 8295", foto: "fotos/Ibai_Remorini.jpeg" },
+    { nombre: "Ibai Remorini", rol: "Instructor de tiro", texto: "ITB 8295", foto: "fotos/galeria/Ibai_Remorini.jpeg" },
     { nombre: "Alan Bergara", rol: "Instructor de tiro", texto: "", foto: "" }
   ],
 
