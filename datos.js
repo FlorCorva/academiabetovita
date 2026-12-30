@@ -47,24 +47,26 @@ const DATOS = {
   ],
 
   // wa (opcional): mensaje que se abre en WhatsApp. link y enlace (opcionales): botón a otra página.
+  // r va entre comillas invertidas ` `: ahí se puede apretar Enter. Un renglón que empieza con * sale como lista.
+  // Entre pregunta y pregunta va una coma: },
   preguntas: [
     { p: "Nunca hice tiro, ¿cómo puedo empezar?",
-      r: "Con el curso de tiro inicial. Primero vemos las medidas de seguridad y después pasamos a la práctica en el polígono, siempre con un instructor al lado. No hace falta experiencia.",
+      r: `Con el curso de tiro inicial. Primero vemos las medidas de seguridad y después pasamos a la práctica en el polígono, siempre con un instructor al lado. No hace falta experiencia.`,
       wa: "Hola Beto, nunca hice tiro y quiero empezar.", boton: "Quiero empezar" },
     { p: "¿Querés adquirir tu arma de fuego?",
-      r: "El primer paso obligatorio es tramitar tu Credencial de Legítimo Usuario (CLU), ya sea por primera vez o renovación. En nuestra academia te asesoramos y acompañamos en cada etapa del trámite para que lo gestiones de manera simple, rápida y segura. Escribinos y empezá hoy mismo.",
+      r: `El primer paso obligatorio es tramitar tu Credencial de Legítimo Usuario (CLU), ya sea por primera vez o renovación. En nuestra academia te asesoramos y acompañamos en cada etapa del trámite para que lo gestiones de manera simple, rápida y segura. Escribinos y empezá hoy mismo.`,
       wa: "Hola Beto, quiero información para adquirir un arma y tramitar la CLU.", boton: "Quiero más información" },
     { p: "¿Cuáles son las formas de pago?",
-      r: "El pago se coordina por WhatsApp cuando reservás tu lugar o hacés tu pedido. Consultanos qué medios de pago hay.",
+      r: `El pago se coordina por WhatsApp cuando reservás tu lugar o hacés tu pedido. Consultanos qué medios de pago hay.`,
       wa: "Hola Beto, quiero consultar por las formas de pago.", boton: "Consultar formas de pago" },
     { p: "¿Realizan trámites ante el RENAR (ex ANMaC)?",
-      r: "Contanos qué necesitás hacer, por ejemplo sacar o renovar la CLU, y te decimos cómo te podemos ayudar.",
+      r: `Contanos qué necesitás hacer, por ejemplo sacar o renovar la CLU, y te decimos cómo te podemos ayudar.`,
       wa: "Hola Beto, quiero consultar por un trámite ante el RENAR.", boton: "Consultar por un trámite" },
     { p: "¿Emiten certificado de los cursos? ¿Sirve para el CV?",
-      r: "Sí, entregamos certificado y lo podés sumar a tu CV. Si lo necesitás para un trabajo o un trámite puntual, consultanos antes de anotarte.",
-      wa: "Hola Beto, quiero consultar por los certificados de los cursos.", boton: "Consultar por certificados" }
+      r: `Sí, entregamos certificado y lo podés sumar a tu CV. Si lo necesitás para un trabajo o un trámite puntual, consultanos antes de anotarte.`,
+      wa: "Hola Beto, quiero consultar por los certificados de los cursos.", boton: "Consultar por certificados" },
     { p: "Asesoramiento en trámites ante el RENAR",
-      r: "¿Necesitás realizar un trámite ante el RENAR y no sabés por dónde empezar? Desde la Academia de Tiro Beto Vita te acompañamos en toda la gestión, desde el inicio hasta su presentación oficial.
+      r: `¿Necesitás realizar un trámite ante el RENAR y no sabés por dónde empezar? Desde la Academia de Tiro Beto Vita te acompañamos en toda la gestión, desde el inicio hasta su presentación oficial.
 Trámites que gestionamos:
 * Reempadronamiento y regularización de armas de fuego no registradas.
 * Tenencia de armas recibidas por herencia.
@@ -72,7 +74,7 @@ Trámites que gestionamos:
 * Inscripción y recategorización de Sectores de Guarda (SDG).
 * Certificación de idoneidad de tiro.
 * Inscripción y trámites para instructores de tiro.
-Contactanos para recibir asesoramiento personalizado",
+Contactanos para recibir asesoramiento personalizado.`,
       wa: "Hola Beto, quiero consultar por los trámites del RENAR.", boton: "Consultar" }
   ],
 
