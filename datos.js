@@ -51,9 +51,10 @@ const DATOS = {
     { p: "Nunca hice tiro, ¿cómo puedo empezar?",
       r: "Con el curso de tiro inicial. Primero vemos las medidas de seguridad y después pasamos a la práctica en el polígono, siempre con un instructor al lado. No hace falta experiencia.",
       wa: "Hola Beto, nunca hice tiro y quiero empezar.", boton: "Quiero empezar" },
-    { p: "¿Cómo puedo comprar un arma? ¿Cómo se saca la CLU?",
-      r: "Para comprar un arma primero necesitás la Credencial de Legítimo Usuario (CLU). Se tramita online en MiRENAR, la plataforma del Registro Nacional de Armas, y dura 5 años. Entre otros requisitos, tenés que ser mayor de 18, no tener antecedentes penales, aprobar el examen psicofísico, hacer la evaluación con un instructor de tiro y declarar dónde vas a guardar el arma.",
-      link: "https://www.argentina.gob.ar/servicio/solicitar-la-credencial-digital-de-legitimo-usuario-clu", enlace: "Ver el trámite oficial" },
+    { p: "¿Querés adquirir tu arma de fuego?",
+      r: "El primer paso obligatorio es tramitar tu Credencial de Legítimo Usuario (CLU), ya sea por primera vez o renovación. En nuestra academia te asesoramos y acompañamos en cada etapa del trámite para que lo gestiones de manera simple, rápida y segura.
+Escribinos y empezá hoy mismo.",
+      link: "https://wa.me/5492215405934 ", enlace: "Quiero más información" },
     { p: "¿Cuáles son las formas de pago?",
       r: "El pago se coordina por WhatsApp cuando reservás tu lugar o hacés tu pedido. Consultanos qué medios de pago hay.",
       wa: "Hola Beto, quiero consultar por las formas de pago.", boton: "Consultar formas de pago" },
