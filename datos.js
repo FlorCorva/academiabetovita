@@ -13,7 +13,7 @@ const DATOS = {
 
   // El primero es el director y sale destacado. Fotos: foto: "fotos/beto.jpg"
   instructores: [
-    { nombre: "Alberto Daniel Vita", rol: "Director y profesor instructor de tiro. ITA 7145.", texto: "Mecánico armero. Está al frente de la academia y de la formación de nuevos instructores.", foto: "fotos/beto.webp" },
+    { nombre: "Alberto Daniel Vita", rol: "Director y profesor instructor de tiro. ITA 7145.", texto: "Mecánico armero. Está al frente de la academia y de la formación de actuales y futuros legítimos usuarios de armas de fuego. Formador de nuevos instructores.", foto: "fotos/beto.webp" },
     { nombre: "Ariel Appezzato", rol: "Instructor de tiro", texto: "ITB 8410", foto: "fotos/Ariel_A.jpeg" },
     { nombre: "Pablo Chazarreta", rol: "Instructor de tiro", texto: "ITB 8471", foto: "fotos/Pablo_C.jpeg" },
     { nombre: "Ibai Remorini", rol: "Instructor de tiro", texto: "ITB 8295", foto: "fotos/Ibai_Remorini.jpeg" },
