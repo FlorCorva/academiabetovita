@@ -1,0 +1,28 @@
+WEB DE LA ACADEMIA DE TIRO BETO VITA
+
+ARCHIVOS
+  index.html   La página
+  datos.js     WhatsApp, redes, instructores, cursos, preguntas, productos y precios (lo único que se edita seguido)
+  escudo.webp, icono.png, fotos   Imágenes
+  letras       Tipografías
+
+1) CARGAR LOS DATOS
+  Abrir datos.js con cualquier editor de texto y completar whatsapp, instagram y tiktok.
+
+2) GALERÍA DE FOTOS Y VIDEOS
+  Poner los archivos en fotos/galeria y agregar una línea por cada uno en "galeria", dentro de datos.js.
+
+   OPCIONAL, MÁS ADELANTE: CONECTAR INSTAGRAM (una sola vez)
+  a. En el Instagram de la academia, pasar la cuenta a profesional (es gratis).
+  b. Crear una cuenta en https://behold.so y agregar el Instagram como fuente.
+     Si no tenés la clave, Behold genera un enlace para que lo autorice el dueño de la cuenta.
+  c. Crear un feed de tipo JSON. La dirección es https://feeds.behold.so/XXXXXXXX
+  d. Copiar solo la parte XXXXXXXX en feedInstagram, dentro de datos.js.
+  Si cambian la clave de Instagram, hay que volver a autorizar.
+
+3) PUBLICAR
+  Subir todos los archivos juntos, en la misma carpeta, a cualquier hosting web.
+  No necesita base de datos ni servidor propio.
+
+FOTOS DE INSTRUCTORES Y PRODUCTOS
+  Poner la imagen en la carpeta "fotos" y completar en datos.js: foto: "fotos/beto.jpg"
