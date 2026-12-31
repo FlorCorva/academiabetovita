@@ -127,7 +127,7 @@ h1 small{display:block;font-size:min(7vw,calc(var(--h)*.105));line-height:1;font
 #instructores{background:linear-gradient(#4f9ade,var(--celeste))}
 #eq{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:18px;margin-top:clamp(28px,4vw,56px)}
 #eq li{background:#fff;border-radius:4px;overflow:hidden}#eq .ft{aspect-ratio:1;background:var(--claro);overflow:hidden}#eq .ft>*{display:block;width:100%;height:100%;object-fit:cover}
-#eq .d{padding:16px 18px 20px}#eq .d p{font-weight:600;margin-top:4px}
+#eq li:not(.dir) .ft>img{object-position:50% 6%}#eq .d{padding:16px 18px 20px}#eq .d p{font-weight:600;margin-top:4px}
 #eq .dir{grid-column:1/-1;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.5fr);background:var(--azul);color:#fff}#eq .dir .ft{aspect-ratio:auto;max-height:480px}
 #eq .dir .d{align-self:center;padding:clamp(20px,4vw,56px)}#eq .dir h3{font-size:clamp(46px,6.6vw,92px);line-height:.88}#eq .dir p{font-size:21px;margin-top:14px;font-weight:400}#eq .dir .rol{font-weight:600;color:var(--oro)}
 @media(max-width:860px){#eq{grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}#eq li:not(.dir) h3{font-size:26px}#eq .d{padding:12px 12px 16px}#eq .d p{font-size:16px}}
@@ -182,7 +182,7 @@ select{height:52px;border:2px solid #fff;border-radius:4px;background:#252527;co
 #fq details{border-top:3px solid var(--azul)}#fq details:last-child{border-bottom:3px solid var(--azul)}
 #fq summary{display:flex;justify-content:space-between;align-items:center;gap:18px;padding:20px 0;cursor:pointer;list-style:none;font:800 clamp(27px,2.9vw,38px)/1 Saira,sans-serif}#fq summary::-webkit-details-marker{display:none}
 #fq summary::after{content:"+";font-weight:600;font-size:1.2em}#fq [open] summary{color:var(--cielo)}#fq [open] summary::after{content:"–"}#fq summary:hover{color:var(--cielo)}
-#fq p{font-size:20px}#fq .b{margin:18px 0 28px}
+#fq p,#fq li{font-size:20px}#fq p+p,#fq ul+p{margin-top:14px}#fq ul{margin-top:8px;display:grid;gap:6px}#fq li{position:relative;padding-left:24px;max-width:60ch}#fq li::before{content:'';position:absolute;left:2px;top:.5em;width:9px;height:9px;border-radius:50%;background:var(--oro)}#fq .b{margin:18px 0 28px}
 @media(max-width:860px){#preguntas .in{grid-template-columns:minmax(0,1fr)}#preguntas h2{position:static}}
 
 #contacto{position:relative;overflow:hidden;background:linear-gradient(#b5daf7,#4f9ade)}
@@ -245,8 +245,9 @@ $('cu').addEventListener('pointermove',e=>{const f=e.target.closest('.noc');if(f
 const campera=n=>`<svg viewBox="0 0 300 300" aria-hidden="true"><rect width="300" height="300" fill="#8fc6f2"/><path d="M6 300Q8 150 58 112L112 88Q150 104 188 88L242 112Q292 150 294 300Z" fill="#191a1e"/><path d="M58 112Q36 140 44 300H6Q8 150 58 112ZM242 112Q264 140 256 300H294Q292 150 242 112Z" fill="#101114"/><path d="M104 92Q98 26 150 24Q202 26 196 92Q150 124 104 92Z" fill="#24262b"/><path d="M118 88Q116 42 150 40Q184 42 182 88Q150 106 118 88Z" fill="#17181c"/><path d="M60 116Q96 190 80 300M240 116Q204 190 220 300" fill="none" stroke="#3f9be0" stroke-width="4"/><text x="150" y="146" text-anchor="middle" fill="#fff" font-family="Saira,Arial Narrow,sans-serif" font-weight="600" font-size="29">${esc(n.split(' ').pop())}</text><image href="escudo.webp" x="95" y="158" width="110" height="110"/></svg>`;
 $('eq').innerHTML=D.instructores.map((p,i)=>`<li${i?'':' class="dir"'}><div class="ft">${p.foto?`<img src="${esc(p.foto)}" alt="${esc(p.nombre)}" loading="lazy">`:campera(p.nombre)}</div><div class="d"><h3>${esc(p.nombre)}</h3><p class="rol">${esc(p.rol)}</p>${p.texto?`<p>${esc(p.texto)}</p>`:''}</div></li>`).join('');
 
-// Preguntas
-$('fq').innerHTML=D.preguntas.map((q,i)=>`<details${i?'':' open'}><summary>${esc(q.p)}</summary><p>${esc(q.r)}</p>${q.wa?`<a class="b" data-wa="${esc(q.wa)}">${esc(q.boton||'Consultar')}</a>`:''}${q.link?`<a class="b" href="${esc(q.link)}" target="_blank" rel="noopener">${esc(q.enlace||'Ver más')}</a>`:''}</details>`).join('');
+// Preguntas: cada renglón es un párrafo y los que empiezan con * arman una lista
+const parrafos=t=>String(t).split('\n').map(l=>l.trim()).filter(Boolean).map(l=>/^[*•-]\s*/.test(l)?`<li>${esc(l.replace(/^[*•-]\s*/,''))}</li>`:`<p>${esc(l)}</p>`).join('').replace(/(<li>.*?<\/li>)+/g,'<ul>$&</ul>');
+$('fq').innerHTML=D.preguntas.map((q,i)=>`<details${i?'':' open'}><summary>${esc(q.p)}</summary>${parrafos(q.r)}${q.wa?`<a class="b" data-wa="${esc(q.wa)}">${esc(q.boton||'Consultar')}</a>`:''}${q.link?`<a class="b" href="${esc(q.link)}" target="_blank" rel="noopener">${esc(q.enlace||'Ver más')}</a>`:''}</details>`).join('');
 
 // Tienda
 $('lp').innerHTML=D.productos.map((p,i)=>`<li><div class="fig"><img src="${esc(p.foto)}" alt="${esc(p.nombre)}" width="800" height="800" loading="lazy"></div><div class="dat"><div><h3>${esc(p.nombre)}</h3><p>${esc(p.precio||'Consultar precio')}${p.aclaracion?`<small>${esc(p.aclaracion)}</small>`:''}</p></div><div class="c"><label for="t${i}">Talle<select id="t${i}">${p.talles.map(t=>`<option>${esc(t)}</option>`).join('')}</select></label><button class="b o" data-add="${i}">Agregar</button></div></div></li>`).join('');
