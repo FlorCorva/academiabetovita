@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Academia de Tiro Beto Vita</title>
-<meta name="claude:search" content="Website of the Academia de Tiro Beto Vita: a sky-blue poster cover with two cut-out shooters and a golden target, a playable target-shooting game, courses with photos, instructors, a clothing shop that orders by WhatsApp, a photo gallery, frequent questions and contact. Sitio web, landing page, tienda, galería y juego de puntería.">
+<meta name="claude:search" content="Website of the Academia de Tiro Beto Vita: a deep-blue poster cover with two cut-out shooters over the embroidered badge, a playable target-shooting game, courses with photos, instructors, a clothing shop that orders by WhatsApp, a photo gallery, frequent questions and contact. Sitio web, landing page, tienda, galería y juego de puntería.">
 <meta name="description" content="Cursos de tiro, formación de instructores y jornadas de entrenamiento con Beto Vita, instructor de tiro y mecánico armero. La Plata y Berisso.">
 <meta property="og:title" content="Academia de Tiro Beto Vita">
 <meta property="og:description" content="Disciplina, capacitación y seguridad.">
@@ -33,25 +33,27 @@ section,footer{padding:clamp(64px,9vw,128px) var(--m)}.in{max-width:1280px;margi
 <body>
 
 <style>
-header{position:sticky;top:0;z-index:5;background:var(--cielo);color:#fff;padding:0 var(--m)}
+header{position:sticky;top:0;z-index:5;background:var(--noche);color:#fff;padding:0 var(--m)}
 header .in{display:flex;align-items:center;min-height:64px;gap:20px}
 .mk{display:flex;align-items:center;gap:10px;margin-right:auto;text-decoration:none;font:600 27px/1 Titulos,sans-serif}.mk img{width:46px;height:46px}
 nav{display:flex}nav a{padding:14px 12px;text-decoration:none;font-weight:600;font-size:17px}nav a:hover{text-decoration:underline;text-underline-offset:6px;text-decoration-thickness:3px;text-decoration-color:var(--oro)}
 #mn{display:none;min-height:44px;padding:6px 16px;background:none;border:2px solid #fff;border-radius:4px;font-weight:600;cursor:pointer}
-@media(max-width:900px){#mn{display:block}nav{display:none;position:absolute;inset:100% 0 auto;background:var(--cielo);flex-direction:column;padding:4px var(--m) 20px}nav.a{display:flex}nav a{font:600 34px/1 Titulos,sans-serif;padding:11px 0}}
+@media(max-width:900px){#mn{display:block}nav{display:none;position:absolute;inset:100% 0 auto;background:var(--noche);flex-direction:column;padding:4px var(--m) 20px}nav.a{display:flex}nav a{font:600 34px/1 Titulos,sans-serif;padding:11px 0}}
 
-#inicio{--h:clamp(600px,calc(100svh - 64px),900px);position:relative;height:var(--h);padding:0;overflow:hidden;background:linear-gradient(var(--cielo),#4f9ade 46%,#b5daf7)}
+#inicio{--h:clamp(600px,calc(100svh - 64px),900px);position:relative;height:var(--h);padding:0;overflow:hidden;background:radial-gradient(circle at 72% 45%,#26509f,var(--azul) 58%,var(--noche))}
 #inicio>*{position:absolute}
-.bl{width:calc(var(--h)*1.5);height:calc(var(--h)*1.5);left:73%;top:55%;margin:calc(var(--h)*-.75) 0 0 calc(var(--h)*-.75)}
+.bl{height:auto;width:calc(var(--h)*1.08);max-width:none;left:72%;top:50%;margin:calc(var(--h)*-.54) 0 0 calc(var(--h)*-.54);opacity:.2;-webkit-mask:linear-gradient(#000 45%,#0005 72%,#0003);mask:linear-gradient(#000 45%,#0005 72%,#0003)}
 #inicio h1{left:0;right:0;top:calc(var(--h)*.035);text-align:center;color:#fff;text-transform:uppercase}
 h1 span{display:block;font-size:min(24vw,calc(var(--h)*.42));line-height:.86;letter-spacing:-.005em}
 h1 small{display:block;font-size:min(6vw,calc(var(--h)*.092));line-height:1;font-weight:600;letter-spacing:.02em;margin-bottom:.12em}
-.dos{left:max(1vw,calc(50% - 780px));bottom:calc(var(--h)*-.038);height:calc(var(--h)*.68);width:auto;max-width:none;filter:drop-shadow(0 0 26px #0a174055)}
-.tx{right:var(--m);bottom:calc(var(--h)*.06);width:min(46%,570px)}
+.dos{left:max(1vw,calc(50% - 780px));bottom:calc(var(--h)*-.038);height:calc(var(--h)*.68);width:auto;max-width:none;filter:drop-shadow(0 0 20px #8fc6f266)}
+.tx{color:#fff;right:var(--m);bottom:calc(var(--h)*.06);width:min(46%,570px)}
+.tx .b:first-child{background:var(--oro);color:var(--noche)}.tx .b:first-child:hover{background:#ffcd5c}
 .tx p{font-size:clamp(16px,1.3vw,20px);line-height:1.35;font-weight:600;margin-bottom:18px}
 @media(max-width:800px),(max-aspect-ratio:1/1){#inicio{--h:clamp(640px,calc(100svh - 64px),880px)}h1 span{font-size:24.5vw}h1 small{font-size:8.6vw}#inicio h1{top:18px}
 .bl{left:78%;top:46%}.dos{height:auto;width:min(112vw,640px);left:-7vw;bottom:225px}
-.tx{left:0;right:0;bottom:0;width:auto;height:250px;padding:18px var(--m);background:var(--azul);color:#fff}.tx p{font-size:16px;line-height:1.3;margin-bottom:14px;max-width:none}.tx .b{flex:1;padding-inline:10px;white-space:nowrap}.tx .b:first-child{background:var(--oro);color:var(--noche)}}
+.tx{left:0;right:0;bottom:0;width:auto;height:250px;padding:18px var(--m);background:var(--azul);color:#fff}.tx p{font-size:16px;line-height:1.3;margin-bottom:14px;max-width:none}.tx .b{flex:1;padding-inline:10px;white-space:nowrap}}
+@media(min-width:600px) and (max-width:800px),(min-width:600px) and (max-aspect-ratio:1/1){h1 span{font-size:19vw}h1 small{font-size:6.4vw}.tx{height:185px}.dos{width:600px;bottom:161px}}
 </style>
 <header><div class="in">
   <a class="mk" href="#inicio"><img src="icono.png" alt="" width="46" height="46">Beto Vita</a>
@@ -60,7 +62,7 @@ h1 small{display:block;font-size:min(6vw,calc(var(--h)*.092));line-height:1;font
 </div></header>
 <main>
 <section id="inicio">
-  <svg class="bl" data-p="-14" viewBox="-100 -100 200 200" aria-hidden="true"><g fill="#fff"><circle r="98" opacity=".09"/><circle r="76" opacity=".1"/><circle r="55" opacity=".14"/><circle r="36" opacity=".22"/></g><circle r="16.500" fill="#f2b632"/><circle r="10.500" fill="#ffd873"/><circle r="5" fill="#fff"/></svg>
+  <img class="bl" data-p="-14" src="escudo.webp" width="880" height="880" alt="">
   <h1 data-p="-5"><small>Academia de Tiro</small><span>Beto Vita</span></h1>
   <img class="dos" data-p="9" src="fotos/portada.webp" width="985" height="830" alt="Beto Vita da indicaciones a un alumno que practica tiro con escopeta, rodilla en tierra">
   <div class="tx"><p>Aprendé todo lo relacionado al tiro y a las armas de fuego en un lugar apropiado, con todas las medidas de seguridad y con profesionales que te van a acompañar en toda la etapa de aprendizaje, desde tus primeros disparos. ¡Tu formación no tiene límites!</p>
@@ -134,7 +136,7 @@ h1 small{display:block;font-size:min(6vw,calc(var(--h)*.092));line-height:1;font
 #eq{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:18px;margin-top:clamp(28px,4vw,56px)}
 #eq li{background:#fff;border-radius:4px;overflow:hidden}#eq .ft{aspect-ratio:1;background:var(--claro);overflow:hidden}#eq .ft>*{display:block;width:100%;height:100%;object-fit:cover}
 #eq li:not(.dir) .ft>img{object-position:50% 6%}#eq .d{padding:16px 18px 20px}#eq .d p{font-weight:600;margin-top:4px}
-#eq .dir{grid-column:1/-1;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.5fr);background:var(--azul);color:#fff}#eq .dir .ft{aspect-ratio:auto;max-height:480px}
+#eq .b{margin-top:18px;min-height:48px}#eq li:not(.dir),#eq li:not(.dir) .d{display:flex;flex-direction:column}#eq li:not(.dir) .d{flex:1}#eq li:not(.dir) .b{margin-top:auto}#eq li:not(.dir) .d p:last-of-type{margin-bottom:14px}#eq .dir{grid-column:1/-1;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.5fr);background:var(--azul);color:#fff}#eq .dir .ft{aspect-ratio:auto;max-height:480px}
 #eq .dir .d{align-self:center;padding:clamp(20px,4vw,56px)}#eq .dir h3{font-size:clamp(40px,5vw,66px);line-height:1}#eq .dir p{font-size:21px;margin-top:14px;font-weight:400}#eq .dir .rol{font-weight:600;color:var(--oro)}
 @media(max-width:860px){#eq{grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}#eq li:not(.dir) h3{font-size:26px}#eq .d{padding:12px 12px 16px}#eq .d p{font-size:16px}}
 @media(max-width:620px){#eq .dir{grid-template-columns:minmax(0,1fr)}#eq .dir .ft{aspect-ratio:1}}
@@ -218,7 +220,7 @@ footer{background:var(--noche);color:#fff;padding-block:36px 100px}
 {
 const $=i=>document.getElementById(i), D=DATOS, quieto=matchMedia('(prefers-reduced-motion:reduce)').matches;
 const esc=s=>String(s??'').replace(/[&<>"']/g,c=>'&#'+c.charCodeAt(0)+';');
-const wa=t=>`https://wa.me/${D.whatsapp.replace(/\D/g,'')}?text=${encodeURIComponent(t)}`;
+const wa=(t,n=D.whatsapp)=>`https://wa.me/${n.replace(/\D/g,'')}?text=${encodeURIComponent(t)}`;
 let reloj; const aviso=t=>{$('avi').textContent=t;$('avi').hidden=false;clearTimeout(reloj);reloj=setTimeout(()=>$('avi').hidden=true,5000)};
 
 // Menú del celular
@@ -249,7 +251,7 @@ $('cu').addEventListener('pointermove',e=>{const f=e.target.closest('.noc');if(f
 
 // Instructores: sin foto se ve la espalda de la campera con el apellido
 const campera=n=>`<svg viewBox="0 0 300 300" aria-hidden="true"><rect width="300" height="300" fill="#8fc6f2"/><path d="M6 300Q8 150 58 112L112 88Q150 104 188 88L242 112Q292 150 294 300Z" fill="#191a1e"/><path d="M58 112Q36 140 44 300H6Q8 150 58 112ZM242 112Q264 140 256 300H294Q292 150 242 112Z" fill="#101114"/><path d="M104 92Q98 26 150 24Q202 26 196 92Q150 124 104 92Z" fill="#24262b"/><path d="M118 88Q116 42 150 40Q184 42 182 88Q150 106 118 88Z" fill="#17181c"/><path d="M60 116Q96 190 80 300M240 116Q204 190 220 300" fill="none" stroke="#3f9be0" stroke-width="4"/><text x="150" y="146" text-anchor="middle" fill="#fff" font-family="Titulos,Arial Narrow,sans-serif" font-weight="600" font-size="29">${esc(n.split(' ').pop())}</text><image href="escudo.webp" x="95" y="158" width="110" height="110"/></svg>`;
-$('eq').innerHTML=D.instructores.map((p,i)=>`<li${i?'':' class="dir"'}><div class="ft">${p.foto?`<img src="${esc(p.foto)}" alt="${esc(p.nombre)}" loading="lazy">`:campera(p.nombre)}</div><div class="d"><h3>${esc(p.nombre)}</h3><p class="rol">${esc(p.rol)}</p>${p.texto?`<p>${esc(p.texto)}</p>`:''}</div></li>`).join('');
+$('eq').innerHTML=D.instructores.map((p,i)=>`<li${i?'':' class="dir"'}><div class="ft">${p.foto?`<img src="${esc(p.foto)}" alt="${esc(p.nombre)}" loading="lazy">`:campera(p.nombre)}</div><div class="d"><h3>${esc(p.nombre)}</h3><p class="rol">${esc(p.rol)}</p>${p.texto?`<p>${esc(p.texto)}</p>`:''}${p.whatsapp?`<a class="b${i?'':' o'}" href="${esc(wa(`Hola ${p.apodo||p.nombre.split(' ')[0]}, te escribo desde la web de la academia.`,p.whatsapp))}" target="_blank" rel="noopener" aria-label="Contactar a ${esc(p.nombre)} por WhatsApp">Contactar</a>`:''}</div></li>`).join('');
 
 // Preguntas: cada renglón es un párrafo y los que empiezan con * arman una lista
 const parrafos=t=>String(t).split('\n').map(l=>l.trim()).filter(Boolean).map(l=>/^[*•-]\s*/.test(l)?`<li>${esc(l.replace(/^[*•-]\s*/,''))}</li>`:`<p>${esc(l)}</p>`).join('').replace(/(<li>.*?<\/li>)+/g,'<ul>$&</ul>');

@@ -12,12 +12,13 @@ const DATOS = {
   feedInstagram: "",
 
   // El primero es el director y sale destacado. Fotos: foto: "fotos/beto.jpg"
+  // whatsapp: con código de país y área, como el de arriba. Vacío no muestra el botón Contactar.
   instructores: [
-    { nombre: "Alberto Daniel Vita", rol: "Director y profesor instructor de tiro. ITA 7145.", texto: "Director de la academia y mecánico armero. Capacita a legítimos usuarios de armas de fuego, actuales y futuros. Formador de nuevos instructores.", foto: "fotos/beto.webp" },
-    { nombre: "Ariel Appezzato", rol: "Instructor de tiro", texto: "ITB 8410", foto: "fotos/Ariel_A.jpeg" },
-    { nombre: "Pablo Chazarreta", rol: "Instructor de tiro", texto: "ITB 8471", foto: "fotos/Pablo_C.jpeg" },
-    { nombre: "Ibai Remorini", rol: "Instructor de tiro", texto: "ITB 8295", foto: "fotos/Ibai_Remorini.jpeg" },
-    { nombre: "Alan Bergara", rol: "Instructor de tiro", texto: "ITB 9228", foto: "fotos/Alan_Bergara.jpeg" }
+    { nombre: "Alberto Daniel Vita", apodo: "Beto", whatsapp: "5492215405934", rol: "Director y profesor instructor de tiro. ITA 7145.", texto: "Director de la academia y mecánico armero. Capacita a legítimos usuarios de armas de fuego, actuales y futuros. Formador de nuevos instructores.", foto: "fotos/beto.webp" },
+    { nombre: "Ariel Appezzato", whatsapp: "", rol: "Instructor de tiro", texto: "ITB 8410", foto: "fotos/Ariel_A.jpeg" },
+    { nombre: "Pablo Chazarreta", whatsapp: "", rol: "Instructor de tiro", texto: "ITB 8471", foto: "fotos/Pablo_C.jpeg" },
+    { nombre: "Ibai Remorini", whatsapp: "", rol: "Instructor de tiro", texto: "ITB 8295", foto: "fotos/Ibai_Remorini.jpeg" },
+    { nombre: "Alan Bergara", whatsapp: "", rol: "Instructor de tiro", texto: "ITB 9228", foto: "fotos/Alan_Bergara.jpeg" }
   ],
 
   cursos: [
